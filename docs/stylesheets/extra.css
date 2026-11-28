@@ -8,3 +8,17 @@ th:empty {
 .md-grid {
     max-width: 100%;
 }
+/* Home-page status notice (.sc-notice in docs/index.md; same rule as the v2 home): the project is no longer
+   actively developed (2026-11-27). Subtle on purpose: muted ink on the code-block ground,
+   a hairline frame all round (no colored left border), theme tokens
+   only so every color scheme follows. */
+.md-typeset .sc-notice {
+    margin: 1em 0;
+    padding: 0.6em 0.9em;
+    border: 1px solid var(--md-default-fg-color--lightest);
+    border-radius: 0.2rem;
+    background: var(--md-code-bg-color);
+    color: var(--md-default-fg-color--light);
+}
+.md-typeset .sc-notice p { margin: 0; }
+.md-typeset .sc-notice strong { color: var(--md-default-fg-color); }

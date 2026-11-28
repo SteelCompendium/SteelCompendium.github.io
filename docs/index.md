@@ -2,6 +2,10 @@
 
 > The Steel Compendium is an independent product published under the DRAW STEEL Creator License and is not affiliated with MCDM Productions, LLC. DRAW STEEL © 2025 MCDM Productions, LLC.
 
+<div class="sc-notice" role="note" markdown>
+**The Steel Compendium is no longer actively developed.** Thank you to everyone who used it, reported issues, and contributed along the way.
+</div>
+
 This compendium is a suite of tools and resources to support 
 [MCDM's Draw Steel TTRPG](https://www.backerkit.com/c/projects/mcdm-productions/mcdm-rpg).
 
