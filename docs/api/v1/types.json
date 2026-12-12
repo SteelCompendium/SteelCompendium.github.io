@@ -23741,6 +23741,14 @@
         "printing": "1.01b"
       },
       {
+        "scc": "mcdm.heroes.v1/feature.trait.time-raider/unstoppable-mind",
+        "url": "https://steelcompendium.io/v2/Browse/feature/trait/time-raider/unstoppable-mind/",
+        "name": "Unstoppable Mind",
+        "type": "trait",
+        "source": "mcdm.heroes.v1",
+        "printing": "1.01b"
+      },
+      {
         "scc": "mcdm.heroes.v1/feature.trait.wode-elf/forest-walk",
         "url": "https://steelcompendium.io/v2/Browse/feature/trait/wode-elf/forest-walk/",
         "name": "Forest Walk",

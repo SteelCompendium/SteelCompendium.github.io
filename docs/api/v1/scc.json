@@ -1,7 +1,7 @@
 {
   "version": 1,
   "scheme_version": 1,
-  "generated": "2026-10-18T22:49:48Z",
+  "generated": "2026-12-12T19:45:08Z",
   "base_url": "https://steelcompendium.io/v2",
   "books": {
     "mcdm.beastheart.v1": {
@@ -13079,6 +13079,14 @@
       "scc": "mcdm.heroes.v1/feature.trait.time-raider/time-raider-traits",
       "url": "https://steelcompendium.io/v2/Browse/feature/trait/time-raider/time-raider-traits/",
       "name": "Time Raider Traits",
+      "type": "trait",
+      "source": "mcdm.heroes.v1",
+      "printing": "1.01b"
+    },
+    {
+      "scc": "mcdm.heroes.v1/feature.trait.time-raider/unstoppable-mind",
+      "url": "https://steelcompendium.io/v2/Browse/feature/trait/time-raider/unstoppable-mind/",
+      "name": "Unstoppable Mind",
       "type": "trait",
       "source": "mcdm.heroes.v1",
       "printing": "1.01b"
