@@ -8,8 +8,8 @@ th:empty {
 .md-grid {
     max-width: 100%;
 }
-/* Home-page status notice (.sc-notice in docs/index.md; same rule as the v2 home): the project is no longer
-   actively developed (2026-11-27). Subtle on purpose: muted ink on the code-block ground,
+/* Home-page status notice (.sc-notice in docs/index.md; same rule as the v2 home): the AI disclosure
+   banner (2026-12-18). Subtle on purpose: muted ink on the code-block ground,
    a hairline frame all round (no colored left border), theme tokens
    only so every color scheme follows. */
 .md-typeset .sc-notice {
